@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "brand": "AquaPure",
+    "capacityMl": 500,
+    "material": "Stainless Steel",
+    "insulated": true,
+    "weightGr": 320,
+    "priceBdt": 950,
+    "color": "Matte Black",
+    "rating": 4.6,
+    "image": "https://via.placeholder.com/150x200?text=AquaPure"
+  },
+  {
+    "id": 2,
+    "brand": "HydroSip",
+    "capacityMl": 750,
+    "material": "BPA-free Plastic",
+    "insulated": false,
+    "weightGr": 180,
+    "priceBdt": 450,
+    "color": "Blue",
+    "rating": 4.1,
+    "image": "https://via.placeholder.com/150x200?text=HydroSip"
+  },
+  {
+    "id": 3,
+    "brand": "ThermoMate",
+    "capacityMl": 1000,
+    "material": "Stainless Steel",
+    "insulated": true,
+    "weightGr": 470,
+    "priceBdt": 1400,
+    "color": "Silver",
+    "rating": 4.8,
+    "image": "https://via.placeholder.com/150x200?text=ThermoMate"
+  },
+  {
+    "id": 4,
+    "brand": "EcoFlow",
+    "capacityMl": 600,
+    "material": "Glass",
+    "insulated": false,
+    "weightGr": 420,
+    "priceBdt": 980,
+    "color": "Clear",
+    "rating": 4.3,
+    "image": "https://via.placeholder.com/150x200?text=EcoFlow"
+  },
+  {
+    "id": 5,
+    "brand": "PocketQuench",
+    "capacityMl": 350,
+    "material": "Aluminium",
+    "insulated": false,
+    "weightGr": 150,
+    "priceBdt": 300,
+    "color": "Red",
+    "rating": 3.9,
+    "image": "https://via.placeholder.com/150x200?text=PocketQuench"
+  }
+]
+
+
+]
